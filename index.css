@@ -30,14 +30,15 @@ header {
 }
 
 .product-card {
+    position: relative;
     width: 350px;
     height: 700px;
-    flex-basis: 350px;
     margin: 0 auto 70px;
     border: 1px solid grey;
     border-radius: 5px;
     display: flex;
     flex-direction: column;
+    flex-basis: 350px;
     gap: 10px;
 
 }
@@ -50,19 +51,16 @@ img {
 }
 
 
-/* 
+
 .product-badge {
-    background-color: orange;
-    width: 20%;
-    color: white;
-    align-self: flex-end;
-    border-radius: 5px;
-    margin: -px -10px -19px;
+    position: absolute;
+    top: -10px;
+    right: -10px;
+
     padding: 5px;
-    font-weight: bold;
-    text-align: center;
-    z-index: 1;
-} */
+    background-color: orange;
+    color: white;
+}
 
 .product-details {
     padding: 20px;
